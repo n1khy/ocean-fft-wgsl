@@ -37,6 +37,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nff747/ocean-fft-wgsl.git"
+    "url": "git+https://github.com/n1khy/ocean-fft-wgsl.git"
   }
 }
