@@ -2,14 +2,14 @@
 
 [![Lunar Paradox](https://img.shields.io/badge/Organization-Lunar_Paradox-0a0e1a?style=for-the-badge&logo=probot&logoColor=d7b886)](https://lunarparadox.com)
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-WebGPU%20Simulation-00f0ff?style=for-the-badge&logo=webgpu)](https://nff747.github.io/ocean-fft-wgsl/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-WebGPU%20Simulation-00f0ff?style=for-the-badge&logo=webgpu)](https://n1khy.github.io/ocean-fft-wgsl/)
 
 ![Ocean FFT WGSL](assets/banner.jpg)
 
 > **Real-Time Phillips Spectrum & Tessendorf Ocean Wave FFT Simulation in WebGPU / WGSL**  
 > *Hardware-accelerated 2D Radix-2 Cooley-Tukey IFFT, statistical Phillips wave spectrum, choppy wave peaks, and Jacobian wave-crest foam generation.*
 
-[![CI](https://github.com/nff747/ocean-fft-wgsl/actions/workflows/ci.yml/badge.svg)](https://github.com/nff747/ocean-fft-wgsl/actions)
+[![CI](https://github.com/n1khy/ocean-fft-wgsl/actions/workflows/ci.yml/badge.svg)](https://github.com/n1khy/ocean-fft-wgsl/actions)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![WebGPU](https://img.shields.io/badge/WebGPU-Enabled-cyan.svg)](https://w3.org/TR/webgpu/)
 [![Vitest](https://img.shields.io/badge/Tested%20With-Vitest-green.svg)](https://vitest.dev/)
@@ -147,8 +147,8 @@ npm run benchmark
 
 ## 📜 License
 
-Apache 2.0 &copy; 2026 [nff747](https://github.com/nff747). Authored with high-performance WebGPU graphics architectures.
+Apache 2.0 &copy; 2026 [n1khy](https://github.com/n1khy). Authored with high-performance WebGPU graphics architectures.
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*
