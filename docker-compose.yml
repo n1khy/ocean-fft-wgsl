@@ -1,6 +1,0 @@
-services:
-  ocean-fft-wgsl:
-    build: .
-    container_name: ocean-fft-wgsl-dev
-    volumes:
-      - .:/app
