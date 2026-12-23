@@ -14,7 +14,6 @@ describe('Beaufort Wind Force Scale Classification', () => {
     expect(gale.scale).toBe(8);
     expect(gale.probableWaveHeightMeters).toBeGreaterThanOrEqual(5.0);
   });
-});
 
   it('should generate valid simulation presets for calm, gale, and storm states', () => {
     const calmPreset = BeaufortScale.getSimulationPreset(0);
@@ -26,3 +25,4 @@ describe('Beaufort Wind Force Scale Classification', () => {
     expect(galePreset.choppiness).toBeCloseTo(1.3, 2);
     expect(galePreset.windSpeed).toBeGreaterThan(17.0);
   });
+});

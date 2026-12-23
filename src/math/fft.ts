@@ -4,8 +4,6 @@
  * and butterfly twiddle factor lookups.
  */
 
-import { Complex } from '../types';
-
 export interface ButterflyTwiddle {
   twiddleR: number;
   twiddleI: number;
